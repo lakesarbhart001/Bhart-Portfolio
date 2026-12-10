@@ -1,6 +1,51 @@
-.env
+
+# Dependencies
 node_modules/
+
+# Environment variables
+.env
 .env.*
+!.env.example
+
+# Logs
+logs/
+*.log
 npm-debug.log*
-.DS_Store
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Test coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# Cache
+.cache/
+.parcel-cache/
+.npm/
+.eslintcache
+.stylelintcache
+
+# Build output
+build/
+dist/
+
+# Editor settings
 .vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.tsbuildinfo
