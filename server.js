@@ -3,23 +3,9 @@ const express = require('express')
 const app = express()
 const path = require('path')
 const port = process.env.PORT
-const mail = require('nodemailer')
+const { Resend } = require('resend');
 
-const transporter = mail.createTransport({
-    service: "gmail",
-    auth: {
-        user: process.env.EMAIL_USER,
-        pass: process.env.EMAIL_PASS
-    }
-})
-transporter.verify((err, success) => {
-    if (err) {
-        console.log("email connection Failed", err)
-    }
-    else {
-        console.log('connection successfull')
-    }
-})
+const resend = new Resend(process.env.RESEND_API_KEY);
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
@@ -31,35 +17,66 @@ app.get('/', (req, res) => {
 })
 app.post('/sendMail', async (req, res) => {
     try {
-        const { name, email, subject, message } = req.body
-        await transporter.sendMail({
-            from: process.env.EMAIL_USER,
-            to: process.env.EMAIL_USER,
-            replyTo: email,
-            subject: `portfolio Contact: ${subject}`,
+        const name = req.body.name?.trim();
+        const subject = req.body.subject?.trim();
+        const message = req.body.message?.trim();
+        const email = req.body.email?.trim();
+
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            return res.status(400).json({
+                success: false,
+                message: 'Please enter a valid emailaddress.'
+            });
+        }
+
+        const { data, error } = await resend.emails.send({
+            from: 'Bhart Portfolio <onboarding@resend.dev>',
+            to: [process.env.EMAIL_USER],
+            // replyTo: email,
+            subject: `Portfolio Contact: ${subject}`,
             text: `
-    name:${name}
-    email:${email}
-    message:
-    ${message}
-    `
-        })
+Name: ${name}
+Email: ${email}
+
+Message:
+${message}
+            `
+        });
+
+        if (error) {
+            console.error('Resend error:', error);
+            return res.status(500).json({
+                success: false,
+                message: 'Unable to send your message. Please try again.'
+            });
+        }
+
+        console.log('Email sent successfully:', data.id);
+
         res.status(200).json({
             success: true,
-            message: 'your Message has been sent Successfully'
-        })
+            message: 'Your message has been sent successfully!'
+        });
 
     } catch (error) {
-        console.error('email sending error', error);
+        console.error('Email sending error:', error);
+
         res.status(500).json({
             success: false,
-            message: 'unable to sent your message. Please try again'
-        })
+            message: 'Unable to send your message. Please try again.'
+        });
     }
+});
+
+app.get('/projects', (req, res) => {
+    res.render('projects')
 })
 
-app.get('/projects',(req,res)=>{
-    res.render('projects')
+app.get('/thankyou', (req, res) => {
+    res.render('thankyou')
+})
+app.get('/test-page', (req, res) => {
+    res.send('Route is working!')
 })
 
 app.listen(port || 3000, "0.0.0.0", () => {

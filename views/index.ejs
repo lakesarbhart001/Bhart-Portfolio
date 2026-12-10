@@ -105,7 +105,8 @@
                         to
                         developing powerful backend systems, I bring ideas to life using <span> HTML, CSS, JavaScript,
                             Node.js, Express, and MongoDB.</span> I focus on writing clean code, creating smooth user
-                        experiences, and building digital products that make an impact.</p>
+                        experiences, and building digital products that make an impact.
+                    </p>
 
 
                     <div class="mainBtns">
@@ -370,7 +371,11 @@
 
 
                     <!-- CONTACT FORM -->
-                    <form class="contactForm" id="contactForm" action="/sendMail" method="post">
+                    <form class="contactForm" id="contactForm" action="https://formsubmit.co/lakesarbhart@gmail.com"
+                        method="POST">
+
+                        <!-- Thank You page redirect -->
+                        <input type="hidden" name="_next" value="https://bhart-portfolio.onrender.com/thankyou">
 
                         <div class="formRow">
 
@@ -433,7 +438,7 @@
 
             <!-- FOOTER -->
 
-           <%- include('footer') %>
+            <%- include('footer') %>
     </section>
 
 
@@ -442,25 +447,25 @@
 
     <!-- ============================================== -->
     <!---------------------------------------------------->
-   <%- include('customCursor') %>
+    <%- include('customCursor') %>
 
-    </section>
+        </section>
 
 
 
-    <!-- GSAP -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js"
-        integrity="sha512-VMHB/Dy1/3d+djJPdMhxbplbZgbfPNHy+yWCxB1MSrwUEcNE+gnviL/DwlGsh9wwobnRTiQc6ChK2ZoJamshXA=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <!-- GSAP -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js"
+            integrity="sha512-VMHB/Dy1/3d+djJPdMhxbplbZgbfPNHy+yWCxB1MSrwUEcNE+gnviL/DwlGsh9wwobnRTiQc6ChK2ZoJamshXA=="
+            crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
-    <!-- GSAP ScrollTrigger -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/ScrollTrigger.min.js"
-        integrity="sha512-D5qw2l97FMLBYpI6cEo6DrCnswh1uRJUPWZnFz31dip5SubdDrsNB/crWM38QEvZbRDobtyvxFRPx9o0ksViMg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <!-- GSAP ScrollTrigger -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/ScrollTrigger.min.js"
+            integrity="sha512-D5qw2l97FMLBYpI6cEo6DrCnswh1uRJUPWZnFz31dip5SubdDrsNB/crWM38QEvZbRDobtyvxFRPx9o0ksViMg=="
+            crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
-    <!-- Add Script File -->
-    <script src="/scripts/index.js"></script>
-    <script src="/scripts/contact.js"></script>
+        <!-- Add Script File -->
+        <script src="/scripts/index.js"></script>
+        <script src="/scripts/contact.js"></script>
 </body>
 
 </html>

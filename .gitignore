@@ -16,7 +16,7 @@ yarn-error.log*
 
 # Runtime data
 pids/
-*.pid
+*.pi
 *.seed
 *.pid.lock
 
