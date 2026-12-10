@@ -1,0 +1,661 @@
+/* =========================================================
+   PROJECTS PAGE — CLEAN RESPONSIVE STYLESHEET
+   Uses the existing global fonts and variables from index.css.
+   Replace the complete contents of /styles/projects.css.
+========================================================= */
+
+/* -------------------- HERO -------------------- */
+
+.projectHero {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(320px, .92fr);
+    align-items: center;
+    gap: clamp(24px, 4vw, 72px);
+
+    width: 100%;
+    min-height: 100svh;
+    padding: clamp(125px, 16vh, 165px) clamp(28px, 6vw, 100px) 70px;
+
+    background:
+        radial-gradient(ellipse at 76% 48%, rgba(126, 76, 190, .22), transparent 38%),
+        linear-gradient(125deg, #030106 0%, #190e2b 52%, #100a1d 100%);
+}
+
+/* Do not add a background image here unless that asset exists. */
+
+.leftPMain {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: clamp(26px, 3.5vw, 44px);
+
+    width: 100%;
+    min-width: 0;
+}
+
+.leftPMain h1 {
+    width: 100%;
+    max-width: 760px;
+
+    margin: 0;
+
+    font-family: var(--logoFont, "Viga", sans-serif);
+    font-size: clamp(3.25rem, 6.2vw, 6.4rem);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -.045em;
+
+    color: transparent;
+    background: linear-gradient(115deg, #f0c4ff 0%, #a67cff 48%, #b2ecff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    overflow-wrap: normal;
+    word-break: normal;
+    text-wrap: balance;
+}
+
+.centerBtns {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 14px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+.projectHeroCTABtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 50px;
+    max-width: 100%;
+    padding: 13px 21px;
+
+    border: 1px solid transparent;
+    border-radius: 12px;
+
+    font-family: var(--normalFont, "Oxygen", sans-serif);
+    font-size: clamp(.88rem, 1vw, 1rem);
+    font-weight: 600;
+    line-height: 1.35;
+    text-align: center;
+    text-decoration: none;
+    white-space: normal;
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        background-color .25s ease,
+        border-color .25s ease;
+}
+
+.projectHeroCTABtn i {
+    flex: 0 0 auto;
+    color: inherit;
+    transition: transform .25s ease;
+}
+
+.projectHeroCTABtn:first-child {
+    color: #210b35;
+    background: linear-gradient(120deg, #c5a3ff, #d78bfa);
+    box-shadow: 0 7px 22px rgba(151, 91, 224, .2);
+}
+
+.projectHeroCTABtn:last-child {
+    color: #e5caff;
+    border-color: rgba(192, 132, 252, .55);
+    background: rgba(139, 92, 246, .08);
+}
+
+/* Gear illustration area */
+.rightPMain {
+    position: relative;
+    z-index: 1;
+
+    display: grid;
+    place-items: center;
+
+    width: 100%;
+    min-width: 0;
+    max-width: 620px;
+    aspect-ratio: 1 / 1;
+    justify-self: center;
+}
+
+.rightPMain::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    width: 72%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(167, 139, 250, .22) 0%,
+        rgba(168, 85, 247, .12) 48%,
+        transparent 72%
+    );
+
+    filter: blur(24px);
+    pointer-events: none;
+}
+
+.pMainGear {
+    display: block;
+
+    width: 88%;
+    max-width: 560px;
+    height: auto;
+    max-height: 72svh;
+
+    object-fit: contain;
+    object-position: center;
+
+    animation: projectGearSpin 24s linear infinite;
+}
+
+.orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    display: block;
+    width: auto;
+    height: clamp(76px, 11vw, 140px);
+    max-width: 42%;
+
+    object-fit: contain;
+    transform: translate(-50%, -50%);
+
+    animation: projectOrbitSpin 14s linear infinite;
+}
+
+@keyframes projectGearSpin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes projectOrbitSpin {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(-360deg); }
+}
+
+/* -------------------- PROJECT SECTIONS -------------------- */
+
+.projectItems {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: clamp(58px, 8vw, 100px);
+
+    width: 100%;
+    padding: clamp(60px, 8vw, 100px) clamp(22px, 5vw, 80px) 90px;
+
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(90, 48, 135, .16), transparent 55%),
+        linear-gradient(135deg, #030106 0%, #100a1d 48%, #160d25 100%);
+}
+
+.projectsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+.projectsContainer h2 {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    margin: 0;
+
+    color: #d8b7ff;
+    font-family: var(--headingFont, "Space Grotesk", sans-serif);
+    font-size: clamp(1.55rem, 2.4vw, 2.25rem);
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.projectsContainer h2 i {
+    flex: 0 0 auto;
+    color: #b98aff;
+    font-size: .85em;
+}
+
+/* Horizontal card rail */
+.projectRow {
+    display: flex;
+    align-items: stretch;
+    gap: clamp(16px, 2.2vw, 30px);
+
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    padding: 6px 4px 20px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+    scrollbar-color: #8b5cf6 rgba(255, 255, 255, .08);
+}
+
+.projectRow::-webkit-scrollbar {
+    height: 6px;
+}
+
+.projectRow::-webkit-scrollbar-track {
+    border-radius: 20px;
+    background: rgba(255, 255, 255, .08);
+}
+
+.projectRow::-webkit-scrollbar-thumb {
+    border-radius: 20px;
+    background: linear-gradient(90deg, #7c3aed, #c084fc);
+}
+
+/* Project card */
+.PI {
+    display: flex;
+    flex: 0 0 clamp(270px, 30vw, 390px);
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+
+    min-width: 0;
+    min-height: 340px;
+    padding: clamp(16px, 2vw, 24px);
+
+    border: 1px solid rgba(192, 132, 252, .2);
+    border-radius: 18px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(42, 26, 65, .78),
+        rgba(13, 8, 23, .92)
+    );
+
+    box-shadow:
+        inset 0 0 12px rgba(157, 93, 220, .12),
+        0 12px 30px rgba(0, 0, 0, .18);
+
+    scroll-snap-align: start;
+}
+
+.PI h3 {
+    width: 100%;
+    margin: 0;
+
+    color: #f0dcff;
+    font-family: var(--headingFont, "Space Grotesk", sans-serif);
+    font-size: clamp(1.15rem, 1.6vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: center;
+    text-wrap: balance;
+}
+
+.projectImgContainer {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    flex: 0 0 auto;
+
+    overflow: hidden;
+    border: 1px solid rgba(216, 190, 255, .25);
+    border-radius: 11px;
+    background: #100a1d;
+}
+
+.PI img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .35s ease;
+}
+
+.PIGithubBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    width: min(180px, 80%);
+    min-height: 42px;
+    padding: 10px 16px;
+
+    border: 1px solid rgba(255, 255, 255, .7);
+    border-radius: 9px;
+
+    color: #17101f;
+    background: #f8f5ff;
+
+    font-family: var(--normalFont, "Oxygen", sans-serif);
+    font-size: .9rem;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition:
+        transform .2s ease,
+        background-color .2s ease,
+        box-shadow .2s ease;
+}
+
+.PIGithubBtn i {
+    color: #17101f;
+}
+
+/* -------------------- HOVER DEVICES ONLY -------------------- */
+
+@media (hover: hover) and (pointer: fine) {
+    .projectHeroCTABtn:first-child:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 28px rgba(167, 139, 250, .34);
+    }
+
+    .projectHeroCTABtn:last-child:hover {
+        transform: translateY(-4px);
+        border-color: #c084fc;
+        background: rgba(139, 92, 246, .16);
+    }
+
+    .projectHeroCTABtn:hover i {
+        transform: translateX(3px);
+    }
+
+    .PI:hover img {
+        transform: scale(1.045);
+    }
+
+    .PIGithubBtn:hover {
+        transform: translateY(-3px);
+        background: #e9ddff;
+        box-shadow: 0 7px 18px rgba(167, 139, 250, .2);
+    }
+}
+
+/* -------------------- MEDIUM LAPTOPS -------------------- */
+
+@media (max-width: 1100px) {
+    .projectHero {
+        grid-template-columns: minmax(0, 1fr) minmax(280px, .85fr);
+        gap: 24px;
+        padding-left: 4vw;
+        padding-right: 4vw;
+    }
+
+    .leftPMain h1 {
+        font-size: clamp(3rem, 6vw, 4.8rem);
+    }
+
+    .projectHeroCTABtn {
+        padding: 12px 16px;
+    }
+
+    .PI {
+        flex-basis: 36%;
+    }
+}
+
+/* -------------------- TABLETS -------------------- */
+
+@media (max-width: 800px) {
+    .projectHero {
+        grid-template-columns: minmax(0, 1fr) minmax(230px, .8fr);
+        gap: 14px;
+        min-height: 760px;
+        padding: 125px 4vw 55px;
+    }
+
+    .leftPMain {
+        gap: 26px;
+    }
+
+    .leftPMain h1 {
+        font-size: clamp(2.8rem, 6.4vw, 4.2rem);
+    }
+
+    .centerBtns {
+        gap: 10px;
+    }
+
+    .projectHeroCTABtn {
+        min-height: 46px;
+        padding: 10px 13px;
+        font-size: .85rem;
+    }
+
+    .pMainGear {
+        width: 96%;
+        max-height: 52svh;
+    }
+
+    .projectItems {
+        padding-left: 4vw;
+        padding-right: 4vw;
+    }
+
+    .PI {
+        flex-basis: 42%;
+    }
+}
+
+/* -------------------- PHONES -------------------- */
+
+@media (max-width: 600px) {
+    .projectHero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 22px;
+
+        width: 100%;
+        min-height: 0;
+        padding: 118px 22px 48px;
+    }
+
+    .leftPMain {
+        align-items: center;
+        gap: 24px;
+
+        width: 100%;
+        max-width: 520px;
+        text-align: center;
+    }
+
+    .leftPMain h1 {
+        width: 100%;
+        max-width: 480px;
+
+        font-size: clamp(2.45rem, 9.6vw, 3.6rem);
+        line-height: 1.1;
+        letter-spacing: -.04em;
+
+        overflow-wrap: normal;
+        word-break: normal;
+        text-align: center;
+    }
+
+    .centerBtns {
+        justify-content: center;
+        align-items: stretch;
+        gap: 11px;
+
+        width: 100%;
+        max-width: 440px;
+    }
+
+    .projectHeroCTABtn {
+        flex: 1 1 150px;
+        min-width: 0;
+        min-height: 46px;
+        padding: 11px 12px;
+        font-size: .82rem;
+    }
+
+    .rightPMain {
+        flex: 0 0 auto;
+
+        width: min(78vw, 310px);
+        max-width: 100%;
+        aspect-ratio: 1 / 1;
+        margin: 0 auto;
+    }
+
+    .pMainGear {
+        width: 88%;
+        max-height: none;
+    }
+
+    .orbit {
+        height: clamp(66px, 18vw, 92px);
+        max-width: 42%;
+    }
+
+    .projectItems {
+        gap: 54px;
+        padding: 58px 18px 65px;
+    }
+
+    .projectsContainer {
+        gap: 18px;
+    }
+
+    .projectsContainer h2 {
+        gap: 10px;
+        font-size: clamp(1.35rem, 5.4vw, 1.7rem);
+    }
+
+    .projectRow {
+        gap: 15px;
+        padding: 4px 3px 16px;
+        scroll-snap-type: x mandatory;
+    }
+
+    .PI {
+        flex: 0 0 min(84vw, 350px);
+        min-height: 315px;
+        gap: 15px;
+        padding: 16px;
+        border-radius: 15px;
+    }
+
+    .PI h3 {
+        font-size: 1.18rem;
+    }
+
+    .PIGithubBtn {
+        min-height: 40px;
+        font-size: .85rem;
+    }
+}
+
+/* -------------------- NARROW PHONES -------------------- */
+
+@media (max-width: 380px) {
+    .projectHero {
+        gap: 18px;
+        padding: 112px 18px 40px;
+    }
+
+    .leftPMain h1 {
+        font-size: clamp(2.2rem, 10vw, 2.65rem);
+    }
+
+    .centerBtns {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .projectHeroCTABtn {
+        flex: 0 0 auto;
+        width: 100%;
+        min-height: 44px;
+    }
+
+    .rightPMain {
+        width: min(76vw, 270px);
+    }
+
+    .projectItems {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .projectsContainer h2 {
+        font-size: 1.28rem;
+    }
+
+    .PI {
+        flex-basis: 86vw;
+        min-height: 295px;
+        padding: 14px;
+    }
+}
+
+/* -------------------- LANDSCAPE PHONES -------------------- */
+
+@media (max-width: 900px) and (orientation: landscape) {
+    .projectHero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(220px, .8fr);
+        align-items: center;
+        min-height: 620px;
+        padding-top: 105px;
+        padding-bottom: 40px;
+    }
+
+    .leftPMain h1 {
+        font-size: clamp(2.5rem, 5vw, 3.7rem);
+    }
+
+    .rightPMain {
+        width: 100%;
+    }
+
+    .pMainGear {
+        max-height: 58svh;
+    }
+}
+
+/* -------------------- ACCESSIBILITY -------------------- */
+
+.projectHeroCTABtn:focus-visible,
+.PIGithubBtn:focus-visible {
+    outline: 2px solid #d8b4fe;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pMainGear,
+    .orbit {
+        animation: none;
+    }
+
+    .projectHeroCTABtn,
+    .projectHeroCTABtn i,
+    .PI img,
+    .PIGithubBtn {
+        transition: none;
+    }
+}

@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhart' Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Remix Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css"
+        integrity="sha512-FdAV4hphiNQnSV3CopyZQ5GY8ZNiwmI0pGo8meKtmmKjtiro8TNuRB6tqanbQo+tMGRcYxYJkBT5lQTe/3oTlQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Add Style Sheet -->
+    <link rel="stylesheet" href=" /styles/index.css">
+</head>
+
+<body>
+
+
+
+    <!-- PAGE 1 -->
+    <section class="page1">
+        <!-- nav -->
+        <%- include('nav')%>
+            <!-- main -->
+            <section class="main" id="main">
+                <div class="leftMain">
+                    <div class="availability">
+                        <p><span class="availableMark"></span> <span class="availableLine">AVAILABLE FOR PROJECTS</span>
+                        </p>
+                    </div>
+                    <div class="heading">
+                        <h1>
+                            <span>Building The Web</span>
+                            <span>Beyond</span>
+                            <span>Expectations</span>
+                        </h1>
+                        <div class="code">
+                            <div class="codeNav">
+                                <div class="codeIcons">
+                                    <div class="codeClose"></div>
+                                    <div class="codeMin"></div>
+                                    <div class="codeMax"></div>
+                                </div>
+                                <div class="vscodeIcon">
+                                    <img src=" /media/images/vscode-icon.svg" alt="code">
+                                </div>
+                            </div>
+                            <div class="codeBody">
+                                <p class="codeLines">
+                                    <span>
+                                        <span class="purple">const</span> <span class="lightBlue">developer</span> <span
+                                            class="purple">=</span>
+                                        <span class="white">{</span>
+                                    </span>
+                                    <span>
+                                        <span class="yellow">name</span>: <span class="green">"Bhart"</span>,
+                                    </span>
+
+                                    <span>
+                                        <span class="yellow">role</span>: <span class="green">"Full-Stack Web
+                                            Developer"</span>
+                                    </span>
+
+                                    <span>};</span>
+
+                                    <span>
+                                        <br><span class="purple">const</span> <span
+                                            class="lightBlue">introduce</span><span class="purple"> = </span><span
+                                            class="lightBlue">person</span>
+                                        <span class="purple">=></span> <span class="green">`</span><span
+                                            class="white">${</span><span class="lightBlue">person</span><span
+                                            class="white">.</span><span class="yellow">name</span><span
+                                            class="white">}</span> <span class="green">|</span> <span
+                                            class="white">${</span><span class="lightBlue">person</span><span
+                                            class="white">.</span><span class="yellow">role</span><span
+                                            class="white">}</span><span class="green">`</span><span
+                                            class="white">;</span>
+                                    </span>
+
+                                    <span>
+                                        <span class="purple">const</span> <span class="lightBlue">profile</span><span
+                                            class="purple"> = </span><span class="lightBlue">introduce</span><span
+                                            class="white">(</span><span class="lightBlue">developer</span><span
+                                            class="white">);</span>
+                                    </span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="introPara">I'm a <span>Full-Stack Web Developer </span>passionate about building
+                        <span>modern,
+                            responsive, and interactive</span> web experiences. From crafting engaging user interfaces
+                        to
+                        developing powerful backend systems, I bring ideas to life using <span> HTML, CSS, JavaScript,
+                            Node.js, Express, and MongoDB.</span> I focus on writing clean code, creating smooth user
+                        experiences, and building digital products that make an impact.</p>
+
+
+                    <div class="mainBtns">
+                        <a href="/projects" class="mainBtnA">
+                            <span> View Projects</span>
+                            <i class="ri-arrow-right-long-line"></i>
+                        </a>
+                        <a href="#contact" class="mainBtnB">
+                            <span>Ask Anithing</span>
+                            <i class="ri-arrow-right-long-line"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="scrollInstruction">
+                    <i class="fa-solid fa-angles-up"></i>
+                </div>
+
+            </section>
+
+            <!-- =============================================================================== -->
+
+            <section class="aboutSection" id="about">
+
+                <div class="topAboutSec">
+
+                    <div class="leftAbout">
+                        <p class="sectionIntro"><span>01/ </span>ABOUT ME</p>
+                        <h2 class="sectionHeading">Beyond just writing code.</h2>
+                        <div class="aboutIntro">
+                            <h2>Hey, I'm <span>Bhart</span>.</h2>
+                            <p class="abtFstPara">A <span>Full-Stack Web Developer</span> who enjoys turning ideas into
+                                meaningful digital
+                                experiences.</p>
+                            <p class="abtSecPara">I focus on <span>clean interfaces</span>, <span>interactive
+                                    experiences</span> and
+                                <span>functional backend systems</span>.
+                            </p>
+                            <span class="abtGreenLine">Creative Developer</span>
+                        </div>
+                        <div class="instaBtn">
+                            <a class="instaLink" href="https://instagram.com/zenovian_b" target="_blank"
+                                rel="noopener noreferrer">
+                                Let's Talk <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="rightAbout">
+                        <div class="aboutImg">
+                            <img src=" /media/images/me.png" alt="Portrait of Bhart">
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="bottomAboutSec">
+                    <div class="aboutHighlight">
+                        <h3>01</h3>
+                        <p><i class="fa-solid fa-palette"></i> Creative thinking</p>
+                    </div>
+                    <div class="aboutHighlight">
+                        <h3>02</h3>
+                        <p><i class="fa-solid fa-code"></i> Clean code</p>
+                    </div>
+                    <div class="aboutHighlight">
+                        <h3>03</h3>
+                        <p><i class="fa-solid fa-brain"></i> Problem solving</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <!--=========================Skills=========================-->
+
+            <section class="skillsSection" id="skills">
+
+                <div class="skillScrollInstruction">
+                    <i class="fa-solid fa-angles-up"></i>
+                    <p>Scroll</p>
+                </div>
+
+                <div class="leftSkills">
+
+                    <p class="sectionIntro"><span>02/ </span>WHAT I KNOW</p>
+                    <h2 class=" skillHeading">Turning <span>Knowledge</span> Into <span>Experiences</span>.
+                    </h2>
+                    <div class="scrollDiv">
+                        <div class="scrollingSkills">
+
+                            <div class="skillsCard" id="skillCard1">
+                                <h2>Frontend Development</h2>
+                                <ul class="skillIcons">
+                                    <li><img src=" /media/images/techIcons/html-5-svgrepo-com.svg" alt=""></li>
+                                    <li><img src=" /media/images/techIcons/css3-svgrepo-com.svg" alt=""></li>
+                                    <li><img src=" /media/images/techIcons/js-official-svgrepo-com.svg" alt=""></li>
+                                    <li><img src=" /media/images/techIcons/react-svgrepo-com.svg" alt=""></li>
+                                </ul>
+                                <h3>Building interactive web experiences.</h3>
+                                <p>Creating <span>responsive</span>, <span>visually engaging</span> and
+                                    <span>interactive</span> user interfaces with clean
+                                    structure, modern styling and dynamic functionality.
+                                </p>
+                            </div>
+                            <div class="skillsCard" id="skillCard2">
+                                <h2>Backend Development</h2>
+                                <ul class="skillIcons">
+                                    <li><img src=" /media/images/techIcons/node.svg" alt=""></li>
+                                    <li><img src=" /media/images/techIcons/ejs-svgrepo-com.svg" alt=""></li>
+                                    <li><img src=" /media/images/techIcons/api-svgrepo-com.svg" alt=""></li>
+                                </ul>
+                                <h3>Powering the logic behind the web.</h3>
+                                <p>Building robust <span>server-side applications</span>,handling
+                                    <span>authentication</span>, creating <span>RESTful APIs</span> and managing
+                                    <span>dynamic web functionality</span>.
+                                </p>
+                            </div>
+
+                            <div class="skillsCard" id="skillCard3">
+                                <h2>Database Management</h2>
+                                <ul class="skillIcons">
+                                    <li><img src=" /media/images/techIcons/mongo.svg" alt=""></li>
+                                    <li><img src=" /media/images/techIcons/icons8-mongoose-48.png" alt=""></li>
+                                </ul>
+                                <h3>Structuring data. Powering applications.</h3>
+                                <p>Designing <span>efficient</span> database structures, managing <span>application
+                                        data</span> and building <span>reliable</span> data-driven solutions using
+                                    <span>MongoDB</span> and <span>Mongoose</span>.
+                                </p>
+                            </div>
+
+                            <div class="skillsCard" id="skillCard4">
+                                <h2>Development Tools</h2>
+                                <ul class="skillIcons">
+                                    <li><img src=" /media/images/techIcons/git.svg" alt=""></li>
+                                    <li><img src=" /media/images/techIcons/coolicons--github-fill-round.svg" alt="">
+                                    </li>
+                                    <li><img src=" /media/images/techIcons/vs-code-svgrepo-com.svg" alt=""></li>
+                                    <li><img src=" /media/images/techIcons/devicon--postman.svg" alt=""></li>
+                                </ul>
+                                <h3>Structuring data. Powering applications.</h3>
+                                <p>Designing <span>efficient</span> database structures, managing <span>application
+                                        data</span> and building <span>reliable</span> data-driven solutions using
+                                    <span>MongoDB</span> and <span>Mongoose</span>.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- =======Contact Section======== -->
+
+
+            <section class="contactSection" id="contact">
+
+                <!-- LEFT CONTACT SECTION -->
+                <section class="leftContactSection">
+
+                    <div class="contactHeading">
+                        <span class="contactBadge">
+                            <span class="availabilityDot"></span>
+                            AVAILABLE FOR WORK
+                        </span>
+
+                        <h2>
+                            Let's Build Something <span>Great</span>.
+                        </h2>
+
+                        <p>
+                            Have a project in mind, need a developer, or just
+                            want to say hello? I'd love to hear from you.
+                            Let's turn your ideas into something meaningful.
+                        </p>
+                    </div>
+
+                    <div class="contactDetails">
+
+                        <h3>Get in Touch</h3>
+
+                        <!-- EMAIL -->
+                        <div class="contactList">
+                            <div class="contactIcon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+
+                            <div class="contactMeDetails">
+                                <p>EMAIL ME AT</p>
+                                <a href="mailto:lakesarbhart@gmail.com">
+                                    lakesarbhart@gmail.com
+                                </a>
+                            </div>
+
+                            <a href="mailto:lakesarbhart@gmail.com" class="contactArrow" aria-label="Send email">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                        <!-- INSTAGRAM -->
+                        <div class="contactList">
+                            <div class="contactIcon">
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+
+                            <div class="contactMeDetails">
+                                <p>FOLLOW ME ON</p>
+                                <a href="https://www.instagram.com/zenovian_b/" target="_blank"
+                                    rel="noopener noreferrer">
+                                    Instagram
+                                </a>
+                            </div>
+
+                            <a href="https://www.instagram.com/zenovian_b/" target="_blank" rel="noopener noreferrer"
+                                class="contactArrow" aria-label="Visit Instagram">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                        <!-- GITHUB -->
+                        <div class="contactList">
+                            <div class="contactIcon">
+                                <i class="fa-brands fa-github"></i>
+                            </div>
+
+                            <div class="contactMeDetails">
+                                <p>EXPLORE MY CODE</p>
+                                <a href="https://github.com/lakesarbhart001" target="_blank" rel="noopener noreferrer">
+                                    GitHub
+                                </a>
+                            </div>
+
+                            <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer"
+                                class="contactArrow" aria-label="Visit GitHub">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                        <div class="contactTagLine">
+                            <span></span>
+                            <p>LET'S CREATE SOMETHING IMPACTFUL.</p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- RIGHT CONTACT SECTION -->
+                <section class="rightContactSection">
+
+                    <div class="contactFormHeading">
+                        <span class="formEyebrow">HAVE AN IDEA?</span>
+
+                        <h3>Send Me a <span>Message.</span></h3>
+
+                        <p>
+                            Tell me a little about what you're thinking.
+                            I'll get back to you as soon as possible.
+                        </p>
+                    </div>
+
+
+                    <!-- CONTACT FORM -->
+                    <form class="contactForm" id="contactForm" action="/sendMail" method="post">
+
+                        <div class="formRow">
+
+                            <div class="formGroup">
+                                <label for="contactName">Your Name</label>
+
+                                <input type="text" id="contactName" name="name" placeholder="John Doe"
+                                    autocomplete="name" required>
+                            </div>
+
+                            <div class="formGroup">
+                                <label for="contactEmail">Email Address</label>
+
+                                <input type="email" id="contactEmail" name="email" placeholder="john@example.com"
+                                    autocomplete="email" required>
+                            </div>
+
+                        </div>
+
+
+                        <div class="formGroup">
+                            <label for="contactSubject">Subject</label>
+
+                            <input type="text" id="contactSubject" name="subject" placeholder="What's this about?"
+                                required>
+                        </div>
+
+
+                        <div class="formGroup">
+                            <label for="contactMessage">Your Message</label>
+
+                            <textarea id="contactMessage" name="message" rows="5"
+                                placeholder="Tell me about your project or idea..." required></textarea>
+                        </div>
+
+
+                        <button type="submit" class="contactSubmitBtn">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+
+                        <div class="contactFormFooter">
+                            <p>
+                                <i class="fa-solid fa-lock"></i>
+                                Your information stays private.
+                            </p>
+
+                            <p>
+                                <i class="fa-regular fa-clock"></i>
+                                Usually replies within 24-48 hours.
+                            </p>
+                        </div>
+
+                    </form>
+
+                </section>
+
+            </section>
+
+            <!-- FOOTER -->
+
+           <%- include('footer') %>
+    </section>
+
+
+
+
+
+    <!-- ============================================== -->
+    <!---------------------------------------------------->
+   <%- include('customCursor') %>
+
+    </section>
+
+
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js"
+        integrity="sha512-VMHB/Dy1/3d+djJPdMhxbplbZgbfPNHy+yWCxB1MSrwUEcNE+gnviL/DwlGsh9wwobnRTiQc6ChK2ZoJamshXA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <!-- GSAP ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/ScrollTrigger.min.js"
+        integrity="sha512-D5qw2l97FMLBYpI6cEo6DrCnswh1uRJUPWZnFz31dip5SubdDrsNB/crWM38QEvZbRDobtyvxFRPx9o0ksViMg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <!-- Add Script File -->
+    <script src="/scripts/index.js"></script>
+    <script src="/scripts/contact.js"></script>
+</body>
+
+</html>

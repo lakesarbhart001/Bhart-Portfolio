@@ -1,0 +1,125 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="mainBody" x1="55" y1="20" x2="350" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8C5FF"></stop>
+      <stop offset=".22" stop-color="#A78BFA"></stop>
+      <stop offset=".52" stop-color="#7138C9"></stop>
+      <stop offset=".8" stop-color="#301451"></stop>
+      <stop offset="1" stop-color="#12091F"></stop>
+    </linearGradient>
+
+    <linearGradient id="rim" x1="80" y1="30" x2="320" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0DEFF"></stop>
+      <stop offset=".3" stop-color="#C4B5FD"></stop>
+      <stop offset=".65" stop-color="#8B5CF6"></stop>
+      <stop offset="1" stop-color="#4C1D95"></stop>
+    </linearGradient>
+
+    <linearGradient id="blade" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#E9D5FF"></stop>
+      <stop offset=".45" stop-color="#A78BFA"></stop>
+      <stop offset="1" stop-color="#5B21B6"></stop>
+    </linearGradient>
+
+    <linearGradient id="darkCore" x1="145" y1="140" x2="255" y2="265" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32145B"></stop>
+      <stop offset=".55" stop-color="#160A29"></stop>
+      <stop offset="1" stop-color="#080410"></stop>
+    </linearGradient>
+
+    <radialGradient id="energy">
+      <stop stop-color="#C4B5FD" stop-opacity=".8"></stop>
+      <stop offset=".55" stop-color="#8B5CF6" stop-opacity=".35"></stop>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"></stop>
+    </radialGradient>
+
+    <filter id="purpleGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"></feGaussianBlur>
+      <feMerge>
+        <feMergeNode in="blur"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+
+    <mask id="gearMask">
+      <rect width="400" height="400" fill="white"></rect>
+      <circle cx="200" cy="200" r="38" fill="black"></circle>
+    </mask>
+  </defs>
+
+  <g mask="url(#gearMask)">
+
+    <!-- Original perfectly aligned outer gear -->
+    <path d="
+    M172.33 57.66 L171.84 22.22 L228.16 22.22 L227.67 57.66
+    L247.21 62.90 L264.51 31.96 L313.28 60.11 L295.13 90.57
+    L309.43 104.87 L339.89 86.72 L368.04 135.49 L337.10 152.79
+    L342.34 172.33 L377.78 171.84 L377.78 228.16 L342.34 227.67
+    L337.10 247.21 L368.04 264.51 L339.89 313.28 L309.43 295.13
+    L295.13 309.43 L313.28 339.89 L264.51 368.04 L247.21 337.10
+    L227.67 342.34 L228.16 377.78 L171.84 377.78 L172.33 342.34
+    L152.79 337.10 L135.49 368.04 L86.72 339.89 L104.87 309.43
+    L90.57 295.13 L60.11 313.28 L31.96 264.51 L62.90 247.21
+    L57.66 227.67 L22.22 228.16 L22.22 171.84 L57.66 172.33
+    L62.90 152.79 L31.96 135.49 L60.11 86.72 L90.57 104.87
+    L104.87 90.57 L86.72 60.11 L135.49 31.96 L152.79 62.90 Z" fill="url(#mainBody)" stroke="url(#rim)" stroke-width="2" stroke-linejoin="round"></path>
+
+    <!-- Outer inset circular structure -->
+    <circle cx="200" cy="200" r="145" stroke="#E9D5FF" stroke-width="1" opacity=".45"></circle>
+    <circle cx="200" cy="200" r="135" stroke="#170A2B" stroke-width="9"></circle>
+    <circle cx="200" cy="200" r="130" stroke="url(#rim)" stroke-width="2"></circle>
+
+    <!-- Angular segmented ring -->
+    <circle cx="200" cy="200" r="116" stroke="#C4B5FD" stroke-width="3" stroke-dasharray="42 12 18 12" transform="rotate(-15 200 200)" opacity=".9"></circle>
+
+    <circle cx="200" cy="200" r="108" stroke="#2D1450" stroke-width="9"></circle>
+
+    <circle cx="200" cy="200" r="103" stroke="#A78BFA" stroke-width="1.5" stroke-dasharray="3 8"></circle>
+
+    <!-- Six futuristic energy blades -->
+    <g transform="translate(200 200)">
+      <g id="energyBlade">
+        <path d="M-10 -82 L0 -102 L10 -82 L5 -69 L-5 -69 Z" fill="url(#blade)" stroke="#E9D5FF" stroke-width="1"></path>
+        <path d="M-3 -88 L0 -97 L3 -88" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" filter="url(#purpleGlow)"></path>
+      </g>
+      <use href="#energyBlade" transform="rotate(60)"></use>
+      <use href="#energyBlade" transform="rotate(120)"></use>
+      <use href="#energyBlade" transform="rotate(180)"></use>
+      <use href="#energyBlade" transform="rotate(240)"></use>
+      <use href="#energyBlade" transform="rotate(300)"></use>
+    </g>
+
+    <!-- Inner energy orbit -->
+    <circle cx="200" cy="200" r="87" stroke="#7C3AED" stroke-width="4" stroke-dasharray="80 14 24 14" filter="url(#purpleGlow)"></circle>
+
+    <circle cx="200" cy="200" r="79" fill="url(#energy)" opacity=".7"></circle>
+
+    <!-- Central futuristic core -->
+    <circle cx="200" cy="200" r="68" fill="url(#darkCore)" stroke="url(#rim)" stroke-width="2"></circle>
+
+    <circle cx="200" cy="200" r="59" stroke="#A78BFA" stroke-width="1" stroke-dasharray="3 5" opacity=".8"></circle>
+
+    <!-- Geometric center details -->
+    <path d="M200 148 L245 174 L245 226 L200 252 L155 226 L155 174 Z" stroke="#A78BFA" stroke-width="2" opacity=".85"></path>
+
+    <path d="M200 160 L235 180 L235 220 L200 240 L165 220 L165 180 Z" stroke="#C4B5FD" stroke-width="1" opacity=".5"></path>
+
+    <!-- Central creative energy symbol -->
+    <path d="M211 166 L182 205 H201 L190 234 L220 193 H200 Z" fill="url(#blade)" filter="url(#purpleGlow)"></path>
+
+    <!-- Small symmetrical light nodes -->
+    <g fill="#E9D5FF" filter="url(#purpleGlow)">
+      <circle cx="200" cy="115" r="2.5"></circle>
+      <circle cx="200" cy="285" r="2.5"></circle>
+      <circle cx="115" cy="200" r="2.5"></circle>
+      <circle cx="285" cy="200" r="2.5"></circle>
+    </g>
+
+    <!-- Center hole boundary -->
+    <circle cx="200" cy="200" r="43" stroke="#C4B5FD" stroke-width="2" opacity=".8"></circle>
+  </g>
+
+  <!-- Transparent center opening: radius exactly 38 -->
+  <circle cx="200" cy="200" r="38" fill="none"></circle>
+</svg>

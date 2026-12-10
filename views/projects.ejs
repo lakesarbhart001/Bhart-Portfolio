@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Add Style Sheet -->
+    <link rel="stylesheet" href="/styles/index.css">
+    <link rel="stylesheet" href="/styles/projects.css">
+</head>
+
+<body>
+    <!-- nav bar -->
+    <%- include('nav') %>
+        <section class="projectHero">
+            <div class="leftPMain">
+                <h1>A Collection of My Work</h1>
+                <div class="centerBtns">
+                    <a class="projectHeroCTABtn" href="#projectItems">Discover My Work <i class="fa-solid fa-arrow-turn-down"></i></a>
+                    <a class="projectHeroCTABtn" href="/#contact">Get in Touch</a>
+                </div>
+            </div>
+            <div class="rightPMain">
+                <img class="pMainGear" src="/media/images/gear.svg" alt="">
+                <img src="/media/images/orbits.svg" alt="" class="orbit">
+
+            </div>
+        </section>
+        <section class="projectItems" id="projectItems">
+
+
+            <div class="projectsContainer">
+                <h2><i class="fa-brands fa-substack"></i>Fullstack Projects</h2>
+
+                <div class="projectRow fsProjectRow"></div>
+            </div>
+
+            <div class="projectsContainer">
+                <h2><i class="fa-solid fa-laptop-code"></i>Frontend Projects</h2>
+
+                <div class="projectRow feProjectRow"></div>
+            </div>
+
+            <div class="projectsContainer">
+                <h2><i class="fa-solid fa-plug"></i>API Integrations</h2>
+
+                <div class="projectRow apiProjectRow"></div>
+            </div>
+
+
+        </section>
+
+        <!-- cursors -->
+        <%- include('customCursor') %>
+            <!-- footer -->
+            <%- include('footer') %>
+
+
+
+
+                <!-- GSAP -->
+                <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js"
+                    integrity="sha512-VMHB/Dy1/3d+djJPdMhxbplbZgbfPNHy+yWCxB1MSrwUEcNE+gnviL/DwlGsh9wwobnRTiQc6ChK2ZoJamshXA=="
+                    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+                <!-- GSAP ScrollTrigger -->
+                <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/ScrollTrigger.min.js"
+                    integrity="sha512-D5qw2l97FMLBYpI6cEo6DrCnswh1uRJUPWZnFz31dip5SubdDrsNB/crWM38QEvZbRDobtyvxFRPx9o0ksViMg=="
+                    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+                <!-- Add Script File -->
+                <script src="/scripts/projects.js"></script>
+                <script src="/scripts/index.js"></script>
+</body>
+
+</html>

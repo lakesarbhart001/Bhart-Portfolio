@@ -1,0 +1,67 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="orbitColor" x1="40" y1="40" x2="360" y2="360">
+      <stop stop-color="#C4B5FD"></stop>
+      <stop offset=".5" stop-color="#8B5CF6"></stop>
+      <stop offset="1" stop-color="#6D28D9"></stop>
+    </linearGradient>
+
+    <linearGradient id="planetColor" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#DDD0FF"></stop>
+      <stop offset=".5" stop-color="#A78BFA"></stop>
+      <stop offset="1" stop-color="#6D28D9"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- ORBIT 1: Radius 155 -->
+  <circle cx="200" cy="200" r="155" stroke="url(#orbitColor)" stroke-width="1.4" opacity=".65"></circle>
+
+  <!-- ORBIT 2: Radius 115 -->
+  <circle cx="200" cy="200" r="115" stroke="#A78BFA" stroke-width="1.5" stroke-dasharray="85 12 32 12" opacity=".85"></circle>
+
+  <!-- ORBIT 3: Radius 76 -->
+  <circle cx="200" cy="200" r="76" stroke="#C4B5FD" stroke-width="1.4" stroke-dasharray="3 6" opacity=".8"></circle>
+
+  <!-- Decorative orbital arcs -->
+  <circle cx="200" cy="200" r="155" stroke="#C4B5FD" stroke-width="3" stroke-dasharray="24 950" stroke-dashoffset="-65" stroke-linecap="round"></circle>
+
+  <circle cx="200" cy="200" r="115" stroke="#DDD0FF" stroke-width="3" stroke-dasharray="35 688" stroke-dashoffset="-260" stroke-linecap="round"></circle>
+
+  <circle cx="200" cy="200" r="76" stroke="#8B5CF6" stroke-width="3" stroke-dasharray="22 456" stroke-dashoffset="-80" stroke-linecap="round"></circle>
+
+  <!-- Outer orbit planets -->
+  <circle cx="200" cy="45" r="8" fill="url(#planetColor)"></circle>
+  <circle cx="200" cy="45" r="12" stroke="#A78BFA" opacity=".45"></circle>
+
+  <circle cx="309.6" cy="309.6" r="6" fill="#C4B5FD"></circle>
+
+  <circle cx="45" cy="200" r="4" fill="#A78BFA"></circle>
+
+  <!-- Middle orbit planets -->
+  <circle cx="281.3" cy="118.7" r="11" fill="url(#planetColor)"></circle>
+  <circle cx="281.3" cy="118.7" r="15" stroke="#C4B5FD" stroke-width="1" opacity=".6"></circle>
+
+  <circle cx="118.7" cy="281.3" r="7" fill="#A78BFA"></circle>
+
+  <circle cx="200" cy="315" r="5" fill="#DDD0FF"></circle>
+
+  <!-- Inner orbit planets -->
+  <circle cx="146.3" cy="146.3" r="6" fill="#C4B5FD"></circle>
+  <circle cx="253.7" cy="253.7" r="5" fill="#A78BFA"></circle>
+
+  <!-- Center element -->
+  <circle cx="200" cy="200" r="25" fill="#190E2B" stroke="#A78BFA" stroke-width="1.5"></circle>
+
+  <circle cx="200" cy="200" r="17" fill="none" stroke="#C4B5FD" stroke-width="1.3"></circle>
+
+  <circle cx="200" cy="200" r="9" fill="url(#planetColor)"></circle>
+
+  <!-- Tiny orbit markers -->
+  <g fill="#C4B5FD">
+    <circle cx="355" cy="200" r="2"></circle>
+    <circle cx="90.4" cy="90.4" r="2"></circle>
+    <circle cx="90.4" cy="309.6" r="2"></circle>
+    <circle cx="309.6" cy="90.4" r="2"></circle>
+  </g>
+</svg>
