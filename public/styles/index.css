@@ -2179,49 +2179,6 @@ select {
     touch-action: manipulation;
 }
 
-/* Keep navigation styles in this stylesheet.
-   Targets the nav.ejs class names used by the existing CSS. */
-nav {
-    width: 100%;
-    min-height: 64px;
-    padding: 10px clamp(16px, 3vw, 38px);
-    gap: clamp(12px, 2.5vw, 38px);
-}
-
-.leftNav {
-    flex: 0 0 auto;
-}
-
-.leftNav h1 {
-    font-size: clamp(1.3rem, 2vw, 1.8rem);
-    white-space: nowrap;
-    letter-spacing: 0.02em;
-}
-
-.centerNav {
-    width: min(42%, 560px);
-    min-width: 300px;
-}
-
-.centerNav ul {
-    gap: clamp(4px, 1vw, 16px);
-    padding: 6px clamp(8px, 1.3vw, 20px);
-}
-
-.centerNav ul li a {
-    font-size: clamp(0.78rem, 0.9vw, 0.95rem);
-    padding: 8px clamp(7px, 0.8vw, 13px);
-    white-space: nowrap;
-}
-
-.rightNav {
-    flex: 0 0 auto;
-}
-
-.rightNav a i {
-    font-size: clamp(1.5rem, 2.2vw, 2.2rem);
-}
-
 /* Hero */
 .main {
     min-height: 700px;
@@ -2623,6 +2580,7 @@ nav {
     nav {
         height: 66px;
         min-height: 60px;
+        width: 100vw;
         padding: 8px 5%;
         gap: 10px;
         border-radius: 0;
@@ -2630,6 +2588,7 @@ nav {
         background: rgba(9, 5, 16, 0.72);
         backdrop-filter: blur(14px);
         -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid #926ec58f;
     }
 
     .leftNav h1 {
@@ -2642,6 +2601,22 @@ nav {
         min-width: 0;
         flex: 1 1 auto;
         height: 100%;
+        display: none;
+        pointer-events: none;
+    }
+    .navMenu{
+        display: block;
+        color:#c59cff;
+        background-color: transparent;
+        outline: none;
+        padding: 1.5%;
+        height: 75%;
+        aspect-ratio: 1;
+        border-radius: 5px;
+        font-size: 2.5vmax;
+    }
+    .mobNavContainer{
+        display: flex;
     }
 
     .centerNav ul {

@@ -1,35 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" fill="none">
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" fill="none">
+
   <defs>
+    <linearGradient id="lines" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C4A5FF" stop-opacity=".48"></stop>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity=".30"></stop>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity=".38"></stop>
+    </linearGradient>
+
     <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
-      <path d="M80 0H0V80" stroke="#A78BFA" stroke-opacity=".13" stroke-width="1"/>
+      <path d="M80 0H0V80" stroke="#A78BFA" stroke-opacity=".09" stroke-width="1.5"></path>
     </pattern>
-    <radialGradient id="glow" cx="50%" cy="0%" r="85%">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".18"/>
-      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="softGlow" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="2.2" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
   </defs>
-  <rect width="1600" height="1000" fill="url(#grid)"/>
-  <rect width="1600" height="1000" fill="url(#glow)"/>
-  <g fill="#A78BFA" filter="url(#softGlow)">
-    <circle cx="112" cy="146" r="1.8" opacity=".65"/>
-    <circle cx="244" cy="318" r="1.2" opacity=".48"/>
-    <circle cx="398" cy="104" r="1.5" opacity=".55"/>
-    <circle cx="532" cy="472" r="1.3" opacity=".42"/>
-    <circle cx="684" cy="188" r="1.7" opacity=".58"/>
-    <circle cx="812" cy="82" r="1.2" opacity=".5"/>
-    <circle cx="956" cy="360" r="1.8" opacity=".52"/>
-    <circle cx="1098" cy="142" r="1.2" opacity=".55"/>
-    <circle cx="1244" cy="492" r="1.6" opacity=".48"/>
-    <circle cx="1410" cy="218" r="1.3" opacity=".6"/>
-    <circle cx="1502" cy="650" r="1.8" opacity=".42"/>
-    <circle cx="172" cy="742" r="1.4" opacity=".48"/>
-    <circle cx="364" cy="884" r="1.7" opacity=".4"/>
-    <circle cx="724" cy="776" r="1.3" opacity=".5"/>
-    <circle cx="1016" cy="912" r="1.6" opacity=".45"/>
-    <circle cx="1328" cy="824" r="1.4" opacity=".52"/>
+
+  <rect width="1600" height="1100" fill="url(#grid)"></rect>
+
+  <!-- Architectural structure 1 -->
+  <g stroke="url(#lines)" stroke-width="4">
+    <path d="M30 1100V750L130 650L230 750V1100"></path>
+    <path d="M30 750H230M80 700V1100M180 700V1100"></path>
+    <path d="M55 850H205M55 950H205"></path>
+    <path d="M30 750L130 820L230 750"></path>
   </g>
+
+  <!-- Architectural structure 2 -->
+  <g stroke="url(#lines)" stroke-width="4">
+    <path d="M280 750V300L390 190L500 300V750"></path>
+    <path d="M280 300H500M335 245V750M445 245V750"></path>
+    <path d="M300 410H480M300 520H480M300 630H480"></path>
+    <path d="M280 300L390 380L500 300"></path>
+  </g>
+
+  <!-- Architectural structure 3 -->
+  <g stroke="url(#lines)" stroke-width="3.5">
+    <path d="M560 1100V650L650 560L740 650V1100"></path>
+    <path d="M560 650H740M605 605V1100M695 605V1100"></path>
+    <path d="M580 770H720M580 880H720M580 990H720"></path>
+  </g>
+
+  <!-- Central geometric structures -->
+  <g stroke="#A78BFA" stroke-opacity=".34" stroke-width="3">
+    <path d="M780 160L900 80L1020 160L900 240Z"></path>
+    <path d="M780 160V310L900 390L1020 310V160"></path>
+    <path d="M900 80V390M780 160H1020"></path>
+
+    <path d="M790 510L900 440L1010 510L900 580Z"></path>
+    <path d="M790 510V650L900 720L1010 650V510"></path>
+    <path d="M900 440V720"></path>
+
+    <circle cx="900" cy="880" r="100"></circle>
+    <circle cx="900" cy="880" r="70"></circle>
+    <path d="M800 880H1000M900 780V980"></path>
+  </g>
+
+  <!-- Architectural structure 4 -->
+  <g stroke="url(#lines)" stroke-width="4">
+    <path d="M1080 1100V600L1180 500L1280 600V1100"></path>
+    <path d="M1080 600H1280M1130 550V1100M1230 550V1100"></path>
+    <path d="M1100 720H1260M1100 840H1260M1100 960H1260"></path>
+    <path d="M1080 600L1180 680L1280 600"></path>
+  </g>
+
+  <!-- Architectural structure 5 -->
+  <g stroke="url(#lines)" stroke-width="4">
+    <path d="M1320 800V250L1430 140L1540 250V800"></path>
+    <path d="M1320 250H1540M1375 195V800M1485 195V800"></path>
+    <path d="M1340 380H1520M1340 510H1520M1340 640H1520"></path>
+    <path d="M1320 250L1430 330L1540 250"></path>
+  </g>
+
+  <!-- Additional edge structures -->
+  <g stroke="#A78BFA" stroke-opacity=".35" stroke-width="3">
+    <path d="M0 400L90 320L180 400V560"></path>
+    <path d="M0 400H180M45 360V560M135 360V560"></path>
+
+    <path d="M1450 1100V850L1525 780L1600 850V1100"></path>
+    <path d="M1450 850H1600M1490 815V1100M1560 815V1100"></path>
+  </g>
+
+  <!-- Small glowing accents -->
+  <g fill="#C4A5FF" fill-opacity=".65">
+    <circle cx="130" cy="650" r="5"></circle>
+    <circle cx="390" cy="190" r="5"></circle>
+    <circle cx="650" cy="560" r="5"></circle>
+    <circle cx="900" cy="80" r="5"></circle>
+    <circle cx="1180" cy="500" r="5"></circle>
+    <circle cx="1430" cy="140" r="5"></circle>
+  </g>
+
 </svg>

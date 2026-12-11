@@ -16,8 +16,11 @@
         integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
         crossorigin="anonymous" referrerpolicy="no-referrer">
 
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+
     <!-- Add Style Sheet -->
-    <link rel="stylesheet" href="/styles/index.css">
+    <link rel="stylesheet" href="/styles/nav.css">
 </head>
 
 <body>
@@ -33,6 +36,18 @@
                 <li><a href="/#skills">Skills</a></li>
                 <li><a href="/projects">Projects</a></li>
                 <li><a href="/#contact">Contact</a></li>
+            </ul>
+        </div>
+        
+        <button class="navMenu"><i class="ri-menu-3-line "></i></button>
+        <div class="mobNavContainer">
+            <i class="ri-close-fill mobNavClose"></i>
+             <ul>
+                <li><a href="/#main"><i class="ri-home-7-line"></i>  Home</a></li>
+                <li><a href="/#about"><i class="ri-file-info-line"></i>  About</a></li>
+                <li><a href="/#skills"><i class="ri-code-s-slash-line"></i> Skills</a></li>
+                <li><a href="/projects"><i class="ri-folder-3-line" ></i> Projects</a></li>
+                <li><a href="/#contact"><i class="ri-mail-send-fill"></i> Contact</a></li>
             </ul>
         </div>
 
@@ -54,7 +69,8 @@
         crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
     <!-- Add Script File -->
-    <script src="/public/scripts/index.js"></script>
+    <script src="/scripts/index.js"></script>
+    <script src="/scripts/nav.js"></script>
 </body>
 
 </html>

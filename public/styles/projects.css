@@ -17,10 +17,13 @@
     width: 100%;
     min-height: 100svh;
     padding: clamp(125px, 16vh, 165px) clamp(28px, 6vw, 100px) 70px;
-
     background:
+        url(/media/images/projects-bg-overlay.svg),
         radial-gradient(ellipse at 76% 48%, rgba(126, 76, 190, .22), transparent 38%),
         linear-gradient(125deg, #030106 0%, #190e2b 52%, #100a1d 100%);
+    background-position: center;
+    background-size: cover;
+    background-blend-mode: color;
 }
 
 /* Do not add a background image here unless that asset exists. */
@@ -142,12 +145,10 @@
     aspect-ratio: 1;
     border-radius: 50%;
 
-    background: radial-gradient(
-        circle,
-        rgba(167, 139, 250, .22) 0%,
-        rgba(168, 85, 247, .12) 48%,
-        transparent 72%
-    );
+    background: radial-gradient(circle,
+            rgba(167, 139, 250, .22) 0%,
+            rgba(168, 85, 247, .12) 48%,
+            transparent 72%);
 
     filter: blur(24px);
     pointer-events: none;
@@ -184,12 +185,19 @@
 }
 
 @keyframes projectGearSpin {
-    to { transform: rotate(360deg); }
+    to {
+        transform: rotate(360deg);
+    }
 }
 
 @keyframes projectOrbitSpin {
-    from { transform: translate(-50%, -50%) rotate(0deg); }
-    to { transform: translate(-50%, -50%) rotate(-360deg); }
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(-360deg);
+    }
 }
 
 /* -------------------- PROJECT SECTIONS -------------------- */
@@ -286,11 +294,9 @@
     border: 1px solid rgba(192, 132, 252, .2);
     border-radius: 18px;
 
-    background: linear-gradient(
-        145deg,
-        rgba(42, 26, 65, .78),
-        rgba(13, 8, 23, .92)
-    );
+    background: linear-gradient(145deg,
+            rgba(42, 26, 65, .78),
+            rgba(13, 8, 23, .92));
 
     box-shadow:
         inset 0 0 12px rgba(157, 93, 220, .12),
@@ -647,6 +653,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     .pMainGear,
     .orbit {
         animation: none;

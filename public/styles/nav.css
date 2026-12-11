@@ -1,0 +1,127 @@
+/* Keep navigation styles in this stylesheet.
+   Targets the nav.ejs class names used by the existing CSS. */
+nav {
+    width: 100%;
+    min-height: 64px;
+    padding: 10px clamp(16px, 3vw, 38px);
+    gap: clamp(12px, 2.5vw, 38px);
+    position: relative;
+}
+
+:root {
+    --normalFont: "Oxygen", sans-serif;
+    --logoFont: "Viga", sans-serif;
+    --headingFont: "Space Grotesk", sans-serif;
+    --introPara: "Inter", sans-serif;
+
+    /* text */
+    --logoColor: #9E5AFD;
+    --navTextColor: #f5a2fdf3;
+
+    /* cursorColor */
+    --cursor-ring-color: var(--logoColor);
+}
+
+
+.leftNav {
+    flex: 0 0 auto;
+}
+
+.leftNav h1 {
+    font-size: clamp(1.3rem, 2vw, 1.8rem);
+    white-space: nowrap;
+    letter-spacing: 0.02em;
+}
+
+.centerNav {
+    width: min(42%, 560px);
+    min-width: 300px;
+}
+
+.centerNav ul {
+    gap: clamp(4px, 1vw, 16px);
+    padding: 6px clamp(8px, 1.3vw, 20px);
+}
+
+.centerNav ul li a {
+    font-size: clamp(0.78rem, 0.9vw, 0.95rem);
+    padding: 8px clamp(7px, 0.8vw, 13px);
+    white-space: nowrap;
+}
+
+.rightNav {
+    flex: 0 0 auto;
+}
+
+.rightNav a i {
+    font-size: clamp(1.5rem, 2.2vw, 2.2rem);
+}
+
+.navMenu {
+    display: none;
+}
+
+.mobNavContainer {
+    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: auto;
+    background: linear-gradient(145deg,
+            rgba(25, 14, 43, 0.673),
+            rgba(10, 6, 18, 0.633));
+    border: 1px solid rgba(167, 139, 250, .18);
+    backdrop-filter: blur(50px);
+    padding: 0 10px;
+    height: 40vh;
+    width: 50vw;
+    border-radius: 20px 3px 3px 20px;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: last baseline;
+    transform: translateX(100%);
+    opacity: 0;
+
+}
+
+.mobNavContainer ul {
+    list-style-type: none;
+    height: 85%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4%;
+    width: 100%;
+}
+
+.mobNavContainer ul li a {
+    text-decoration: none;
+    font-family: var(--headingFont  );
+    color: #eee3ff;
+    font-weight: 400;
+
+    font-size: 18px;
+    width: 100%;
+}
+
+.mobNavContainer ul li {
+    width: 100%;
+    height: 15%;
+    display: flex;
+    align-items: center;
+    background-color: #827d8d90;
+
+    border-radius: 9px 2px 2px 9px;
+    padding: 0 15px;
+
+}
+
+.mobNavClose {
+    left: 5%;
+    color: #c59cff;
+    padding: 1px;
+    border-radius: 5px;
+    font-size: 2.5vmax;
+}
